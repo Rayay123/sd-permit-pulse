@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A refreshable San Diego development permit pipeline and dashboard by Raynard Taneka.">
+  <title>San Diego Permit Pulse | Raynard Taneka</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Public-data pipeline</p>
+      <h1>San Diego Permit Pulse</h1>
+      <p class="lede">A weekly-updated view of development approvals, processing time, housing units, and near-term permit volume.</p>
+    </div>
+    <p class="update" id="update"></p>
+  </header>
+
+  <main>
+    <section aria-labelledby="overview-title">
+      <h2 id="overview-title">Current view</h2>
+      <div class="metrics" id="metrics"></div>
+      <p class="small">Source: City of San Diego Open Data Portal. The dashboard excludes the current partial month from forecasting.</p>
+    </section>
+
+    <section class="chart-section" aria-labelledby="trend-title">
+      <div>
+        <p class="eyebrow">Ingest → clean → model</p>
+        <h2 id="trend-title">Monthly approvals and a six-month baseline forecast</h2>
+        <p>The solid line shows issued approvals in the cleaned data. The dashed line is a simple trend-and-seasonality baseline, intended as a planning reference rather than an official forecast.</p>
+        <p class="model-note" id="model-note"></p>
+      </div>
+      <div id="trend-chart" class="chart"></div>
+    </section>
+
+    <section class="chart-section" aria-labelledby="processing-title">
+      <div>
+        <p class="eyebrow">Operational view</p>
+        <h2 id="processing-title">Median time from creation to issue</h2>
+        <p>Processing time varies because the dataset mixes many approval types and project sizes. This chart is descriptive, not a service-level measure.</p>
+      </div>
+      <div id="processing-chart" class="chart"></div>
+    </section>
+
+    <section class="chart-section" aria-labelledby="types-title">
+      <div>
+        <p class="eyebrow">What is being issued?</p>
+        <h2 id="types-title">Most common approval types</h2>
+        <p>The pipeline standardizes missing values and counts unique approval IDs before creating this ranking.</p>
+      </div>
+      <div id="types-chart" class="chart tall"></div>
+    </section>
+
+    <section class="pipeline" aria-labelledby="pipeline-title">
+      <h2 id="pipeline-title">Pipeline</h2>
+      <div class="steps">
+        <article><strong>1. Ingest</strong><p>Download the City’s annual issued-approval files.</p></article>
+        <article><strong>2. Clean</strong><p>Parse dates, remove duplicate IDs, and handle invalid durations.</p></article>
+        <article><strong>3. Model</strong><p>Fit a transparent monthly trend and seasonal baseline.</p></article>
+        <article><strong>4. Publish</strong><p>Write a compact JSON file for this browser dashboard.</p></article>
+      </div>
+    </section>
+
+    <section class="limitations" aria-labelledby="limits-title">
+      <h2 id="limits-title">Limitations</h2>
+      <p>Permit issuance is not the same as completed construction. The records include multiple approval categories, and dwelling-unit fields are not populated for every permit. Forecast performance can change when policy, staffing, or construction demand shifts.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Raynard Taneka · Official City of San Diego open data · Refreshed with GitHub Actions</p>
+  </footer>
+
+  <div class="tooltip" role="status" aria-live="polite"></div>
+</body>
+</html>
+

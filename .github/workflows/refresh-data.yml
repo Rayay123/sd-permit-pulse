@@ -1,0 +1,30 @@
+name: Refresh permit dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 15 * * 2"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: sh scripts/download_data.sh
+      - run: python src/pipeline.py
+      - name: Commit refreshed dashboard data
+        run: |
+          git config user.name "permit-pulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data/dashboard.json
+          git diff --cached --quiet || git commit -m "Refresh permit dashboard data"
+          git push
+

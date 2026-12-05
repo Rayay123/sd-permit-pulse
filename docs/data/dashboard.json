@@ -1,0 +1,346 @@
+{
+  "generated_at": "2026-12-04T17:06:45",
+  "source": "City of San Diego Open Data Portal",
+  "summary": {
+    "approvals": 161960,
+    "date_start": "2024-01-01",
+    "date_end": "2026-12-04",
+    "latest_month": "November 2026",
+    "latest_approvals": 4723,
+    "latest_processing_days": 1.0,
+    "housing_units": 6141
+  },
+  "monthly": [
+    {
+      "month": "2024-01",
+      "approvals": 4818,
+      "processing_days": 3.0,
+      "valuation": 228781710.33,
+      "housing_units": 143
+    },
+    {
+      "month": "2024-02",
+      "approvals": 4388,
+      "processing_days": 4.0,
+      "valuation": 307608093.02,
+      "housing_units": 131
+    },
+    {
+      "month": "2024-03",
+      "approvals": 4699,
+      "processing_days": 3.0,
+      "valuation": 312094914.47,
+      "housing_units": 140
+    },
+    {
+      "month": "2024-04",
+      "approvals": 5013,
+      "processing_days": 5.0,
+      "valuation": 344722733.7,
+      "housing_units": 259
+    },
+    {
+      "month": "2024-05",
+      "approvals": 5169,
+      "processing_days": 5.0,
+      "valuation": 271955695.57,
+      "housing_units": 185
+    },
+    {
+      "month": "2024-06",
+      "approvals": 4563,
+      "processing_days": 3.0,
+      "valuation": 145101738.62,
+      "housing_units": 193
+    },
+    {
+      "month": "2024-07",
+      "approvals": 4580,
+      "processing_days": 2.0,
+      "valuation": 130124329.94,
+      "housing_units": 168
+    },
+    {
+      "month": "2024-08",
+      "approvals": 4564,
+      "processing_days": 1.0,
+      "valuation": 227224042.75,
+      "housing_units": 217
+    },
+    {
+      "month": "2024-09",
+      "approvals": 4365,
+      "processing_days": 2.0,
+      "valuation": 272035124.32,
+      "housing_units": 163
+    },
+    {
+      "month": "2024-10",
+      "approvals": 4796,
+      "processing_days": 1.0,
+      "valuation": 363636568.91,
+      "housing_units": 173
+    },
+    {
+      "month": "2024-11",
+      "approvals": 4113,
+      "processing_days": 1.0,
+      "valuation": 345411095.86,
+      "housing_units": 201
+    },
+    {
+      "month": "2024-12",
+      "approvals": 4014,
+      "processing_days": 3.0,
+      "valuation": 334499023.17,
+      "housing_units": 130
+    },
+    {
+      "month": "2025-01",
+      "approvals": 4470,
+      "processing_days": 2.0,
+      "valuation": 191084232.1,
+      "housing_units": 121
+    },
+    {
+      "month": "2025-02",
+      "approvals": 4329,
+      "processing_days": 2.0,
+      "valuation": 115737416.4,
+      "housing_units": 195
+    },
+    {
+      "month": "2025-03",
+      "approvals": 4821,
+      "processing_days": 2.0,
+      "valuation": 190448092.39,
+      "housing_units": 134
+    },
+    {
+      "month": "2025-04",
+      "approvals": 4757,
+      "processing_days": 2.0,
+      "valuation": 208190102.65,
+      "housing_units": 186
+    },
+    {
+      "month": "2025-05",
+      "approvals": 4508,
+      "processing_days": 2.0,
+      "valuation": 215693980.51,
+      "housing_units": 162
+    },
+    {
+      "month": "2025-06",
+      "approvals": 4400,
+      "processing_days": 3.0,
+      "valuation": 305571318.11,
+      "housing_units": 150
+    },
+    {
+      "month": "2025-07",
+      "approvals": 4594,
+      "processing_days": 2.0,
+      "valuation": 276434122.4,
+      "housing_units": 194
+    },
+    {
+      "month": "2025-08",
+      "approvals": 4529,
+      "processing_days": 1.0,
+      "valuation": 183690259.57,
+      "housing_units": 220
+    },
+    {
+      "month": "2025-09",
+      "approvals": 4790,
+      "processing_days": 1.0,
+      "valuation": 271477268.54,
+      "housing_units": 159
+    },
+    {
+      "month": "2025-10",
+      "approvals": 5148,
+      "processing_days": 2.0,
+      "valuation": 279472886.13,
+      "housing_units": 192
+    },
+    {
+      "month": "2025-11",
+      "approvals": 3863,
+      "processing_days": 2.0,
+      "valuation": 217833362.64,
+      "housing_units": 147
+    },
+    {
+      "month": "2025-12",
+      "approvals": 4352,
+      "processing_days": 2.0,
+      "valuation": 279175588.56,
+      "housing_units": 162
+    },
+    {
+      "month": "2026-01",
+      "approvals": 4205,
+      "processing_days": 3.0,
+      "valuation": 254592066.11,
+      "housing_units": 221
+    },
+    {
+      "month": "2026-02",
+      "approvals": 3669,
+      "processing_days": 2.0,
+      "valuation": 125643777.93,
+      "housing_units": 165
+    },
+    {
+      "month": "2026-03",
+      "approvals": 4623,
+      "processing_days": 3.0,
+      "valuation": 158364503.85,
+      "housing_units": 241
+    },
+    {
+      "month": "2026-04",
+      "approvals": 4781,
+      "processing_days": 2.0,
+      "valuation": 209875778.96,
+      "housing_units": 194
+    },
+    {
+      "month": "2026-05",
+      "approvals": 4276,
+      "processing_days": 2.0,
+      "valuation": 171085148.68,
+      "housing_units": 184
+    },
+    {
+      "month": "2026-06",
+      "approvals": 4714,
+      "processing_days": 2.0,
+      "valuation": 226796137.7,
+      "housing_units": 124
+    },
+    {
+      "month": "2026-07",
+      "approvals": 4811,
+      "processing_days": 1.0,
+      "valuation": 224405260.14,
+      "housing_units": 230
+    },
+    {
+      "month": "2026-08",
+      "approvals": 5042,
+      "processing_days": 1.0,
+      "valuation": 173697817.4,
+      "housing_units": 191
+    },
+    {
+      "month": "2026-09",
+      "approvals": 5192,
+      "processing_days": 1.0,
+      "valuation": 424457643.4,
+      "housing_units": 128
+    },
+    {
+      "month": "2026-10",
+      "approvals": 5575,
+      "processing_days": 1.0,
+      "valuation": 172164833.03,
+      "housing_units": 170
+    },
+    {
+      "month": "2026-11",
+      "approvals": 4723,
+      "processing_days": 1.0,
+      "valuation": 281381950.51,
+      "housing_units": 151
+    },
+    {
+      "month": "2026-12",
+      "approvals": 706,
+      "processing_days": 1.0,
+      "valuation": 15185329.6,
+      "housing_units": 17
+    }
+  ],
+  "forecast": [
+    {
+      "month": "2026-12",
+      "approvals": 4497
+    },
+    {
+      "month": "2027-01",
+      "approvals": 4465
+    },
+    {
+      "month": "2027-02",
+      "approvals": 4483
+    },
+    {
+      "month": "2027-03",
+      "approvals": 4548
+    },
+    {
+      "month": "2027-04",
+      "approvals": 4642
+    },
+    {
+      "month": "2027-05",
+      "approvals": 4741
+    }
+  ],
+  "forecast_evaluation": {
+    "model": "linear trend with annual seasonality",
+    "holdout_months": 6,
+    "mae": 676.3,
+    "mape": 0.131
+  },
+  "approval_types": [
+    {
+      "type": "No-Plan - Residential - Combination Mech/Elec/Plum",
+      "approvals": 29779
+    },
+    {
+      "type": "Traffic Control Permit",
+      "approvals": 29740
+    },
+    {
+      "type": "Photovoltaic - SB 379",
+      "approvals": 16228
+    },
+    {
+      "type": "Combination Building Permit",
+      "approvals": 13385
+    },
+    {
+      "type": "Building Permit",
+      "approvals": 8093
+    },
+    {
+      "type": "Electrical Pmt",
+      "approvals": 7519
+    },
+    {
+      "type": "Approval - Construction - Right Of Way Pmt-Const Plan",
+      "approvals": 7433
+    },
+    {
+      "type": "Transportation Permit",
+      "approvals": 6163
+    },
+    {
+      "type": "Construction Noise Permit",
+      "approvals": 5046
+    },
+    {
+      "type": "No-Plan - Nonresidential/Multifamily - Electrical",
+      "approvals": 4879
+    }
+  ],
+  "notes": [
+    "The forecast is a descriptive baseline, not an official City projection.",
+    "The current partial month is excluded from model fitting.",
+    "Housing units are based on positive dwelling-unit and ADU fields in the permit records."
+  ]
+}

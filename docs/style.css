@@ -1,0 +1,93 @@
+:root {
+  --ink: #17231f;
+  --muted: #5e6c65;
+  --line: #d9e3de;
+  --green: #176b52;
+  --gold: #d99933;
+  --paper: #f4f8f6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: white;
+  font: 16px/1.55 Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.hero,
+main,
+footer {
+  width: min(1100px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: end;
+  padding: 5rem 0 3rem;
+}
+
+.eyebrow {
+  margin: 0 0 .5rem;
+  color: var(--green);
+  font-size: .78rem;
+  font-weight: 760;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 { line-height: 1.08; }
+h1 { margin: 0; font-size: clamp(3rem, 7vw, 5.8rem); }
+h2 { margin: 0 0 .75rem; font-size: clamp(1.8rem, 3.5vw, 3rem); }
+.lede { max-width: 720px; margin-top: 1.5rem; color: var(--muted); font-size: 1.2rem; }
+.update { min-width: 175px; color: var(--muted); font-size: .9rem; text-align: right; }
+
+section { padding: 3rem 0; border-top: 1px solid var(--line); }
+.metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; margin-top: 1.5rem; }
+.metric, .steps article { padding: 1.2rem; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
+.metric span { display: block; color: var(--muted); }
+.metric strong { display: block; margin-top: .25rem; font-size: 1.8rem; }
+.small, .model-note { color: var(--muted); font-size: .9rem; }
+
+.chart-section { display: grid; grid-template-columns: minmax(250px,.8fr) minmax(0,1.4fr); gap: 2.5rem; align-items: center; }
+.chart-section p { color: var(--muted); }
+.chart { min-height: 350px; }
+.chart.tall { min-height: 460px; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.axis text { fill: var(--muted); font-size: 11px; }
+.axis path, .axis line { stroke: var(--line); }
+
+.steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; }
+.steps p { margin-bottom: 0; color: var(--muted); }
+.limitations p { max-width: 780px; color: var(--muted); }
+footer { padding: 2rem 0 4rem; color: var(--muted); font-size: .9rem; }
+
+.tooltip {
+  position: fixed;
+  z-index: 5;
+  max-width: 230px;
+  padding: .6rem .75rem;
+  border-radius: 6px;
+  color: white;
+  background: var(--ink);
+  font-size: .85rem;
+  pointer-events: none;
+  opacity: 0;
+}
+
+@media (max-width: 780px) {
+  .hero { display: block; padding-top: 3rem; }
+  .update { text-align: left; }
+  .chart-section { grid-template-columns: 1fr; }
+  .metrics, .steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+@media (max-width: 480px) {
+  .metrics, .steps { grid-template-columns: 1fr; }
+}
+

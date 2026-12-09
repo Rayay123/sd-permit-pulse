@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T17:06:45",
+  "generated_at": "2026-12-09T01:19:25",
   "source": "City of San Diego Open Data Portal",
   "summary": {
-    "approvals": 161960,
+    "approvals": 162385,
     "date_start": "2024-01-01",
-    "date_end": "2026-12-04",
+    "date_end": "2026-12-07",
     "latest_month": "November 2026",
-    "latest_approvals": 4723,
+    "latest_approvals": 4722,
     "latest_processing_days": 1.0,
-    "housing_units": 6141
+    "housing_units": 6147
   },
   "monthly": [
     {
@@ -244,24 +244,24 @@
     },
     {
       "month": "2026-10",
-      "approvals": 5575,
+      "approvals": 5573,
       "processing_days": 1.0,
       "valuation": 172164833.03,
       "housing_units": 170
     },
     {
       "month": "2026-11",
-      "approvals": 4723,
+      "approvals": 4722,
       "processing_days": 1.0,
       "valuation": 281381950.51,
       "housing_units": 151
     },
     {
       "month": "2026-12",
-      "approvals": 706,
+      "approvals": 1134,
       "processing_days": 1.0,
-      "valuation": 15185329.6,
-      "housing_units": 17
+      "valuation": 20711665.46,
+      "housing_units": 23
     }
   ],
   "forecast": [
@@ -271,7 +271,7 @@
     },
     {
       "month": "2027-01",
-      "approvals": 4465
+      "approvals": 4464
     },
     {
       "month": "2027-02",
@@ -279,7 +279,7 @@
     },
     {
       "month": "2027-03",
-      "approvals": 4548
+      "approvals": 4547
     },
     {
       "month": "2027-04",
@@ -293,49 +293,49 @@
   "forecast_evaluation": {
     "model": "linear trend with annual seasonality",
     "holdout_months": 6,
-    "mae": 676.3,
+    "mae": 675.8,
     "mape": 0.131
   },
   "approval_types": [
     {
       "type": "No-Plan - Residential - Combination Mech/Elec/Plum",
-      "approvals": 29779
+      "approvals": 29867
     },
     {
       "type": "Traffic Control Permit",
-      "approvals": 29740
+      "approvals": 29847
     },
     {
       "type": "Photovoltaic - SB 379",
-      "approvals": 16228
+      "approvals": 16250
     },
     {
       "type": "Combination Building Permit",
-      "approvals": 13385
+      "approvals": 13415
     },
     {
       "type": "Building Permit",
-      "approvals": 8093
+      "approvals": 8106
     },
     {
       "type": "Electrical Pmt",
-      "approvals": 7519
+      "approvals": 7538
     },
     {
       "type": "Approval - Construction - Right Of Way Pmt-Const Plan",
-      "approvals": 7433
+      "approvals": 7455
     },
     {
       "type": "Transportation Permit",
-      "approvals": 6163
+      "approvals": 6197
     },
     {
       "type": "Construction Noise Permit",
-      "approvals": 5046
+      "approvals": 5061
     },
     {
       "type": "No-Plan - Nonresidential/Multifamily - Electrical",
-      "approvals": 4879
+      "approvals": 4889
     }
   ],
   "notes": [

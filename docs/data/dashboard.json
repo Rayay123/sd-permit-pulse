@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T01:19:25",
+  "generated_at": "2026-12-16T07:23:32",
   "source": "City of San Diego Open Data Portal",
   "summary": {
-    "approvals": 162385,
+    "approvals": 163655,
     "date_start": "2024-01-01",
-    "date_end": "2026-12-07",
+    "date_end": "2026-12-14",
     "latest_month": "November 2026",
-    "latest_approvals": 4722,
+    "latest_approvals": 4717,
     "latest_processing_days": 1.0,
-    "housing_units": 6147
+    "housing_units": 6216
   },
   "monthly": [
     {
@@ -209,7 +209,7 @@
     },
     {
       "month": "2026-05",
-      "approvals": 4276,
+      "approvals": 4277,
       "processing_days": 2.0,
       "valuation": 171085148.68,
       "housing_units": 184
@@ -244,38 +244,38 @@
     },
     {
       "month": "2026-10",
-      "approvals": 5573,
+      "approvals": 5570,
       "processing_days": 1.0,
       "valuation": 172164833.03,
       "housing_units": 170
     },
     {
       "month": "2026-11",
-      "approvals": 4722,
+      "approvals": 4717,
       "processing_days": 1.0,
       "valuation": 281381950.51,
       "housing_units": 151
     },
     {
       "month": "2026-12",
-      "approvals": 1134,
+      "approvals": 2411,
       "processing_days": 1.0,
-      "valuation": 20711665.46,
-      "housing_units": 23
+      "valuation": 69506504.48,
+      "housing_units": 92
     }
   ],
   "forecast": [
     {
       "month": "2026-12",
-      "approvals": 4497
+      "approvals": 4495
     },
     {
       "month": "2027-01",
-      "approvals": 4464
+      "approvals": 4463
     },
     {
       "month": "2027-02",
-      "approvals": 4483
+      "approvals": 4482
     },
     {
       "month": "2027-03",
@@ -283,7 +283,7 @@
     },
     {
       "month": "2027-04",
-      "approvals": 4642
+      "approvals": 4641
     },
     {
       "month": "2027-05",
@@ -293,49 +293,49 @@
   "forecast_evaluation": {
     "model": "linear trend with annual seasonality",
     "holdout_months": 6,
-    "mae": 675.8,
+    "mae": 674.3,
     "mape": 0.131
   },
   "approval_types": [
     {
-      "type": "No-Plan - Residential - Combination Mech/Elec/Plum",
-      "approvals": 29867
+      "type": "Traffic Control Permit",
+      "approvals": 30146
     },
     {
-      "type": "Traffic Control Permit",
-      "approvals": 29847
+      "type": "No-Plan - Residential - Combination Mech/Elec/Plum",
+      "approvals": 30118
     },
     {
       "type": "Photovoltaic - SB 379",
-      "approvals": 16250
+      "approvals": 16343
     },
     {
       "type": "Combination Building Permit",
-      "approvals": 13415
+      "approvals": 13497
     },
     {
       "type": "Building Permit",
-      "approvals": 8106
+      "approvals": 8164
     },
     {
       "type": "Electrical Pmt",
-      "approvals": 7538
+      "approvals": 7580
     },
     {
       "type": "Approval - Construction - Right Of Way Pmt-Const Plan",
-      "approvals": 7455
+      "approvals": 7496
     },
     {
       "type": "Transportation Permit",
-      "approvals": 6197
+      "approvals": 6267
     },
     {
       "type": "Construction Noise Permit",
-      "approvals": 5061
+      "approvals": 5094
     },
     {
       "type": "No-Plan - Nonresidential/Multifamily - Electrical",
-      "approvals": 4889
+      "approvals": 4923
     }
   ],
   "notes": [
